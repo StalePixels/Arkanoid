@@ -1,0 +1,23 @@
+round 5
+seed 32
+miss 0
+passes 5000
+poke 200 0x94dc 32
+poke 500 0x94dc 32
+poke 800 0x94dc 32
+poke 1100 0x94dc 32
+poke 1400 0x94dc 32
+poke 1700 0x94dc 32
+poke 2000 0x94dc 32
+poke 2300 0x94dc 32
+poke 2600 0x94dc 32
+poke 2900 0x94dc 32
+poke 3200 0x94dc 32
+poke 3500 0x94dc 32
+poke 3800 0x94dc 32
+poke 4100 0x94dc 32
+poke 4400 0x94dc 32
+poke 4700 0x94dc 32
+poke 400 0x955a 9
+poke 400 0x955b 9
+poke 400 0x955c 9

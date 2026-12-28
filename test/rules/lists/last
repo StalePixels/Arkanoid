@@ -1,0 +1,5 @@
+round 32
+seed 9
+miss 0
+passes 5000
+poke 300 0x94f0 1

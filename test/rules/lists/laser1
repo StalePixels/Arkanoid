@@ -1,0 +1,6 @@
+round 14
+seed 77
+miss 0
+passes 5000
+laser 50
+poke 10 0x95f6 8
