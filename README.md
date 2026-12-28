@@ -8,6 +8,16 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 You need the original game as `Arkanoid.tap`. The program reads its rounds, texts, tunes and pictures from that file, and has none of them itself. You must own the original or be allowed to use it.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Arkanoid Enhancer](https://spun.nextbestnetwork.com/catalogue/e6540w). On a Next with SPUN:
+
+```
+.spun get e6540w
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/e6540w/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/arkanoid](https://www.stalepixels.com/dev/spooge/arkanoid/).
+
 ## Play
 
 Put `Arkanoid.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `Arkanoid.tap` is not in the same folder, the program downloads it once, over WiFi.
